@@ -2,8 +2,6 @@
 
 i'm **gourav**, a 21 y/o cs grad. i like building things around **systems programming**, **full-stack**, and **developer tools** - mostly digging into how stuff works at tje  and automating away the boring parts.
 
-<sub>also a wanna-be game dev & graphics programmer :&lt;</sub>
-
 ---
 
 #### languages
