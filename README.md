@@ -1,6 +1,6 @@
 ### hey, visitor :D
 
-i'm **gourav**, a 21 y/o cs grad. i like building things around **systems programming**, **full-stack**, and **developer tools** - mostly digging into how stuff works at it's core and automating away the boring parts.
+i'm **gourav**, a B.Tech CSE undergrad at IIIT Nagpur (2025–2029). i like building things around **systems programming**, **networking**, **open source**, and **developer tools** — mostly digging into how stuff works at its core and automating away the boring parts.
 
 ---
 
