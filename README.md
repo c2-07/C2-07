@@ -1,4 +1,4 @@
-### hey, visitor :D
+### hey :D
 
 i'm **gourav**, a B.Tech CSE undergrad at IIIT Nagpur (2025–2029). i like building things around **systems programming**, **networking**, **open source**, and **developer tools** — mostly digging into how stuff works at its core and automating away the boring parts.
 
